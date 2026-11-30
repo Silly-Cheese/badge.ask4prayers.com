@@ -1,5 +1,5 @@
-const CACHE = "tpp-badge-v9";
-const CORE = ["./", "./index.html", "./styles.css?v=9", "./app.js?v=9", "./manifest.webmanifest", "./icon.svg"];
+const CACHE = "tpp-badge-v10-legal";
+const CORE = ["./", "./index.html", "./styles.css?v=9", "./app.js?v=9", "./manifest.webmanifest", "./icon.svg", "./terms.html", "./privacy.html"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)));
